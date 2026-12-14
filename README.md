@@ -1,134 +1,41 @@
-# 👋 Hi, I'm Grace Kitonyi
+# Grace Nzambali Kitonyi
 
-I am an applied mathematician and MSc candidate in Mathematical Epidemiology at the African Institute for Mathematical Sciences (AIMS), Rwanda, and a Mastercard Foundation Scholar. My research focuses on applied mathematical modelling of biological and population systems, including epidemiology, infectious disease dynamics, and ecological processes, complemented by data analytics and the integration of cybersecurity principles to strengthen health systems and support digital transformation.
+**Applied Mathematician · Mathematical Epidemiologist · Data Scientist**
 
----
-## 🔗 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/grace-kitonyi-88143429b)  
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)](https://github.com/gracekitonyi-bit)  
-📧 **Email:** [grace.kitonyi@aims.ac.rw](mailto:grace.kitonyi@aims.ac.rw)  
-🌐 **Portfolio:** [Visit My Portfolio Website](https://gracekitonyi-bit.github.io/my---portfolio-/)  
-📊 **RPubs:** [View My Statistical Reports](https://rpubs.com/Grace_k)
-📱 **Phone/WhatsApp:**  
-- [WhatsApp +254706684060](https://wa.me/254706684060) | [Call +254706684060](tel:+254706684060)  
-- [Call/SMS +250796605142](tel:+250796605142)
+[Portfolio](https://gracekitonyi-bit.github.io/my---portfolio-/) · [LinkedIn](https://www.linkedin.com/in/grace-kitonyi-88143429b) · [RPubs](https://rpubs.com/Grace_k) · [Email](mailto:gracekitonyi28@gmail.com)
 
- 
+## About me
 
+I use mathematics, statistics, and machine learning to study disease patterns and make sense of incomplete health data. I’m particularly interested in disease surveillance, climate and health, and how public health teams can use early warnings to prepare for outbreaks.
 
----
+I hold an MSc in Mathematical Sciences, specialising in Mathematical Epidemiology, from the African Institute for Mathematical Sciences (AIMS) Rwanda, and a BSc in Mathematics from the University of Nairobi. Beyond research, I teach mathematics and IT, design digital learning materials, and build interactive tools that let people explore models for themselves.
 
-## 🚀 Featured Projects  
+## Selected work
 
-🔐 WebGuard – Automated Web Vulnerability Scanner
+| Project | What you’ll find | Explore |
+| --- | --- | --- |
+| **Cholera early warning in Kenya** | An investigation of three-week outbreak warnings across Kenya’s 47 counties, comparing machine learning models with an ARIMA baseline and using SHAP to interpret predictions. | [Repository](https://github.com/gracekitonyi-bit/cholera-early-warning-kenya) |
+| **Measles surveillance in Africa** | An R analysis of reported cases from 46 countries, examining reporting gaps, annual trends, and Madagascar’s contribution to the 2019 peak. | [Published report](https://rpubs.com/Grace_k/measles-surveillance-africa-2012-2025) |
+| **Diabetes progression simulator** | An interactive Python app for exploring mathematical models of diabetes progression and comparing simulated intervention scenarios. | [Repository](https://github.com/gracekitonyi-bit/interactive-diabetes-simulator) · [Streamlit app](https://interactive-diabetes-simulator-enhzsjwfdgkzknx8cj8bml.streamlit.app/) |
+| **Survival analysis in R** | Worked examples covering time to tumour onset in the rats dataset and a comparison of Cox and Royston–Parmar models using lung cancer data. | [Rats analysis](https://rpubs.com/Grace_k/rats-survival-analysis) · [Lung cancer analysis](https://rpubs.com/Grace_k/1416838) |
+| **Kenya Health Intelligence** | A project in development exploring how county-level health and vulnerability data could support resource prioritisation. | [Repository](https://github.com/gracekitonyi-bit/kenya-health-intelligence) |
+| **Cyber risk quantification dashboard** | A Monte Carlo simulator for comparing possible annual losses with and without security controls. | [Repository](https://github.com/gracekitonyi-bit/cyber-risk-quant-dashboard) · [Streamlit app](https://cyber-risk-quant-dashboard-inkqfw8fenncu5cfz75xup.streamlit.app/) |
 
-A Python-based tool that scans web applications for OWASP Top 20 vulnerabilities, helping developers identify and mitigate security risks efficiently.
-Focus: Security assessment, risk identification, mitigation strategies
-Tools: Python, OWASP standards, web security testing
-Impact: Automates vulnerability detection, reduces manual auditing time, and enhances web application security awareness
+## Methods and tools
 
+- **Scientific computing:** R, Python, SciPy, MATLAB, Maple, and Wolfram Mathematica.
+- **Modelling:** Infectious disease modelling, time-series forecasting, machine learning, model interpretation, survival analysis, and numerical simulation.
+- **Data and reporting:** Excel, SQL, Stata, SPSS, Power BI, R Markdown, and Streamlit.
+- **Field data and digital learning:** KoboToolbox, REDCap, Moodle, eXeLearning, and SCORM.
 
----
+## Learning resources and demos
 
-### 🧮 Mathematical Modelling of Diabetes Progression
+- [Python practice notebooks](https://github.com/gracekitonyi-bit/gracekitonyi-bit-daily-reports)
+- [Mathematics and statistics study materials](https://github.com/gracekitonyi-bit/AIMS-Rwanda-Study-Resources)
+- [Cipher Game](https://gracekitonyi-bit.github.io/cipher-game/) and [Password Strength Checker](https://gracekitonyi-bit.github.io/password-strength-checker/)
+- [IndabaX Kenya AI Summit plenary recap](https://www.linkedin.com/posts/grace-kitonyi-88143429b_indabaxkenya2026-aiinhealth-machinelearning-activity-7485355202959765504-wsdu)
 
-A research project exploring **diabetes dynamics** and **control strategies** using **applied mathematical and epidemiological models**.  
-**Focus:** Epidemiological modeling, scenario simulation, optimization of treatment strategies  
-**Tools:** Python, R, MATLAB, ODEs, compartmental models  
-**Impact:** Provides insights into **optimal intervention strategies**, supports **evidence-based decision-making**, and contributes to **better diabetes management**
+## Contact
 
----
-
-### 🧩 Cipher Game
-
-A **cryptography-based web game** that challenges users to **decode secret messages and solve ciphers**, combining learning with interactive fun.  
-**Focus:** Cryptography, logical reasoning, web interactivity  
-**Tools:** HTML, CSS, JavaScript  
-**Impact:** Engages users in **practical problem-solving**, strengthens understanding of cryptographic concepts, and demonstrates applied programming skills  
-🎮 [Play the Game](https://gracekitonyi-bit.github.io/cipher-game/)
-
----
-
-### 🔑 Password Strength Checker
-
-An **interactive web tool** that tests password strength and provides **visual feedback and guidance** for creating secure passwords.  
-**Focus:** Cybersecurity, user awareness, interactive design  
-**Tools:** HTML, CSS, JavaScript  
-**Impact:** Helps users **improve password security**, promotes good cybersecurity habits, and demonstrates applied web development skills  
-🧠 [Try It Here](https://gracekitonyi-bit.github.io/password-strength-checker/)
-
-
----
-### 📝 Daily Reports
-
-A personal **daily reflections and progress journal** documenting my learning journey and project work at **AIMS Rwanda**.  
-**Focus:** Self-reflection, learning documentation, progress tracking  
-**Tools:** Markdown, GitHub, Jupyter Notebooks  
-**Impact:** Captures insights, tracks personal growth, and provides a **transparent record of learning and development**  
-📔 [View Reports](https://github.com/gracekitonyi-bit/gracekitonyi-bit-daily-reports/)
-
-
----
-
-### 📈 Parametric Survival Analysis — Rats Dataset
-
-A full survival analysis project using the **rats dataset** in R,
-applying parametric and semi-parametric models to analyse
-time-to-tumour onset in a carcinogenic treatment study.
-
-**Focus:** Survival analysis, parametric modelling, frailty models
-**Tools:** R, flexsurv, survminer, ggplot2, kableExtra
-**Methods:** Kaplan–Meier, Cox regression, Weibull AFT,
-frailty model, AIC model selection
-**Key result:** Weibull model best fit (AIC = 578.21),
-treated rats have 2× the tumour hazard of controls
-
-📄 [View Full Report on RPubs](https://rpubs.com/Grace_k/rats-survival-analysis)
-💻 [View Code on GitHub](https://github.com/walternyamutamba-svg/rats-survival-analysis)
-
----
-### 🛠 Skills & Tools
-
-**Programming & Scientific Computing**  
-- Python (NumPy, Pandas, SciPy), R (tidyverse), MATLAB, Mathematica  
-- Numerical analysis, algorithm implementation, simulation workflows  
-
-**Data Analysis & Visualization**  
-- Data cleaning, transformation, exploratory analysis, and statistical testing  
-- Dashboards and interactive visualisations (Power BI, Streamlit, Matplotlib, ggplot2)  
-- Data-driven reporting for research and humanitarian programs  
-
-**Mathematical & Epidemiological Modelling**  
-- Deterministic & stochastic models for infectious and non-communicable diseases  
-- Ordinary differential equations (ODEs) and compartmental models (SIR-type)  
-- Model calibration, sensitivity analysis, scenario simulation  
-- Optimisation of intervention and control strategies  
-
-**Artificial Intelligence & Machine Learning (Applied)**  
-- Predictive modelling and feature engineering  
-- Model evaluation and interpretation  
-- AI-driven analytics for health and social impact  
-
-**Cybersecurity & Digital Risk Analysis**  
-- Web vulnerability assessment (OWASP Top vulnerabilities)  
-- Threat identification, risk mitigation, and digital safety training  
-
-**Software, Tools & Systems**  
-- Version control and collaborative workflows (Git, GitHub)  
-- Linux-based development environments  
-- Reproducible research and documentation (LaTeX, Jupyter Notebooks)  
-- Web technologies (HTML, CSS, JavaScript)
-
-
-## 📊 GitHub Stats
-
-![Grace's GitHub stats](https://github-readme-stats.vercel.app/api?username=gracekitonyi-bit&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gracekitonyi-bit&layout=compact&theme=radical)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=gracekitonyi-bit&theme=radical)  
-![Trophies](https://github-profile-trophy.vercel.app/?username=gracekitonyi-bit&theme=radical&row=1&column=6)
-
-
-
----
-
-⭐️ *Thanks for visiting my GitHub! Let’s connect and collaborate 🚀*
+**Personal:** [gracekitonyi28@gmail.com](mailto:gracekitonyi28@gmail.com)  
+**Institutional:** [grace.kitonyi@aims.ac.rw](mailto:grace.kitonyi@aims.ac.rw)
